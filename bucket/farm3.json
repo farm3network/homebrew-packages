@@ -1,12 +1,12 @@
 {
   "architecture": {
     "64bit": {
-      "hash": "6b09ef53e78577c3d4d4ebfbf8f02bd7ba396762ef8f2f1f236d547daf6ff25d",
-      "url": "https://github.com/farm3network/packages/releases/download/v0.25.0/farm3-windows-amd64.zip"
+      "hash": "ff169fce6dc7a2a39acc19ec10ac9a727f98546092cf0bacdab7fee6f6607ed7",
+      "url": "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-windows-amd64.zip"
     },
     "arm64": {
-      "hash": "ae83add58d21a9fe87e2a88715ff58232d60f520da0f59e91af68c4930458ec9",
-      "url": "https://github.com/farm3network/packages/releases/download/v0.25.0/farm3-windows-arm64.zip"
+      "hash": "caf135675b59825026f182e2a7593f6891bfab6e2d8c8f08ba8906784c3f6fa0",
+      "url": "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-windows-arm64.zip"
     }
   },
   "bin": [
@@ -17,5 +17,5 @@
   "description": "Farm3 CLI (provider/consumer node runner)",
   "homepage": "https://github.com/farm3network/packages",
   "license": "Proprietary",
-  "version": "0.25.0"
+  "version": "0.26.0"
 }
