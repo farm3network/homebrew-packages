@@ -1,27 +1,27 @@
 class Farm3 < Formula
   desc "Farm3 CLI (provider/consumer node runner)"
   homepage "https://github.com/farm3network/packages"
-  version "0.26.0"
+  version "0.27.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-darwin-arm64.tar.gz"
-      sha256 "92a23b02c845ba294a6ba72e7f0dc5015c0cfabada8a4071c95cffd9a879ba82"
+      url "https://github.com/farm3network/packages/releases/download/v0.27.0/farm3-darwin-arm64.tar.gz"
+      sha256 "1f581f4d6205ddff76b4c3bf5a00091afe226cf9f5864f90878f4c2a2b363cd7"
     end
     on_intel do
-      url "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-darwin-amd64.tar.gz"
-      sha256 "6901168c80a62f7e49da49ff0dc411364c252d4a46ae913e39a283748eda622a"
+      url "https://github.com/farm3network/packages/releases/download/v0.27.0/farm3-darwin-amd64.tar.gz"
+      sha256 "19b88cae5ed5646356fd3507c542523edda9c17dfce514a41e1fca747d38a796"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-linux-arm64.tar.gz"
-      sha256 "3099a014d3a5f6aecacf650803dfcf35c3c43d6762a092ffc9e40eef710d8232"
+      url "https://github.com/farm3network/packages/releases/download/v0.27.0/farm3-linux-arm64.tar.gz"
+      sha256 "594748bb12eae380af36c1ff68ca3eefaf494d93816c96e568acb8f087edff74"
     end
     on_intel do
-      url "https://github.com/farm3network/packages/releases/download/v0.26.0/farm3-linux-amd64.tar.gz"
-      sha256 "082a96a7bb04e45d1e95e743b125d4fe20e7792979bcd2f0ce8cf0ef3bf68c15"
+      url "https://github.com/farm3network/packages/releases/download/v0.27.0/farm3-linux-amd64.tar.gz"
+      sha256 "98c043bd4f587aa4d6290f34b964a6a2cffa88ae5a388b41bdebbb925fabc831"
     end
   end
 
